@@ -1,0 +1,34 @@
+<page in progress, more details and pictures will be added later but this text is the gist of it>
+
+There are two options for flashing firmware binaries.
+
+1. Flash with STLink via SWD
+2. Flash via USB
+
+### Flashing with STLink via SWD
+* Buy a cheap gumstick shaped STLink V2 clone
+  * Actual STLink V2 pucks from ST itself which are white may not work
+  * I don't have one of 'the real thing', and am unable to test it
+* Update the clone's firmware
+* Download and install STM32CubeProgrammer
+* Hook up the wires for 3.3v, GND, SWCLK, and SWDIO on the programmer and the microcontroller module
+* Open STM32CubeProgrammer and select 'STLink' in the top right
+* Connect
+* Use the second button down on the left (has a down arrow pointing at a generic disk looking thing)
+* Browse to the binary file path and Start Programming
+* If all goes well, you will get not one but three popup messages saying that programming and verification are complete
+
+### Flash via USB
+* Steps for this are very similar to flashing via STLink but you don't have to buy an STLink programmer stick
+* Download and install STM32CubeProgrammer
+* Plug in the USB-A side of your cable to your computer
+* For F4:
+    * Hold down the 'boot1' button and then plug in the USB-C end to the microcontroller module
+* For F4Lite:
+    * Pull the thin plastic protective cover off the micro DIP switch and move position 3 to the "ON" setting, then plug in the USB-C end of the cable to the microcontroller module
+* Open STM32CubeProgrammer
+* Select USB in the top right menu
+* Use the little refresh button in the top right and you should see the module
+* Use the "Open File" tab in the top left-ish to select your firmware binary
+* Over on the right near the "USB" pane where you refreshed, there's a button that says "Read"
+  * Use the dropdown to change this to "Download" and download the firmware
