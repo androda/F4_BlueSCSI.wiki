@@ -29,3 +29,9 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
   * F4Lite 1100/750
 * PowerBook 5x0 Series
   * F4Lite 930/750
+
+## SGI Hardware
+### Desktops
+* Indy
+  * One report of F4 BlueSCSI booting IRIX on the SGI Indy
+  * More information about this system will be provided when possible (IRIX version, hardware specs, etc)
