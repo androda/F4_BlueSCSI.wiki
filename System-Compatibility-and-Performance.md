@@ -34,4 +34,5 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
 ### Desktops
 * Indy
   * One report of F4 BlueSCSI booting IRIX on the SGI Indy
-  * More information about this system will be provided when possible (IRIX version, hardware specs, etc)
+  * IRIX 6.5.22, MIPS R4600 Processor at 133MHz, F4 BlueSCSI is the only device on the bus
+  * Max read and write speed near 2MB per second, [full benchmark results here](https://github.com/androda/F4_BlueSCSI/blob/main/docs/Bench_Results/SGI/Indy_R6400_133.txt)
