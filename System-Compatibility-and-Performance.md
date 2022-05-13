@@ -12,21 +12,25 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
   * Macintosh IIci
     * F4 1400/1000
   * Quadra 700
-    * F4 1400/1100
+    * F4 1600/1600
+    * F4 XCVR 1600/1600
   * LC II
-    * F4 900/650
+    * F4 1100/880
   * LC III
-    * F4 1400/900
+    * F4 1600/1200
 * PowerMacs
   * PowerMac 9600
     * F4 1500/1250
+    * F4 XCVR 2048/1600 (9600 with G3 upgrade)
   * Beige G3
-    * F4 1800/1300  (sometimes 1800/1500, depends on the SD card's mood)
-    * F4Lite 1800/1300
+    * F4 1900/1800
+    * F4 XCVR 1800/1800
+    * F4Lite 1880/1750
+    * F4Lite XCVR 1780/1760
 
 ### PowerBooks
 * PowerBook 180
-  * F4Lite 1100/750
+  * F4Lite 1260/850
 * PowerBook 5x0 Series
   * F4Lite 930/750
 
@@ -34,5 +38,6 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
 ### Desktops
 * Indy
   * One report of F4 BlueSCSI booting IRIX on the SGI Indy
+  * One report of F4Lite BlueSCSI booting and working on SGI Indy
   * IRIX 6.5.22, MIPS R4600 Processor at 133MHz, F4 BlueSCSI is the only device on the bus
-  * Max read and write speed near 2MB per second, [full benchmark results here](https://github.com/androda/F4_BlueSCSI/blob/main/docs/Bench_Results/SGI/Indy_R6400_133.txt)
+  * Max read and write speed near 2MB per second for F4 BlueSCSI, [full benchmark results here](https://github.com/androda/F4_BlueSCSI/blob/main/docs/Bench_Results/SGI/Indy_R6400_133.txt)
