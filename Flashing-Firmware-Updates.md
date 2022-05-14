@@ -21,7 +21,7 @@ There are two options for flashing firmware binaries.
 ### Flash via USB
 * Steps for this are very similar to flashing via STLink but you don't have to buy an STLink programmer stick
 * Download and install STM32CubeProgrammer
-* Generally speaking, removing the termination resistor packs will allow programming via USB to work
+* Generally speaking, removing the termination resistor packs or moving termination jumpers to 'off' will allow programming via USB to work
 * Plug in the USB-A side of your cable to your computer
 * For F4:
     * Hold down the 'boot1' button and then plug in the USB-C end to the microcontroller module
