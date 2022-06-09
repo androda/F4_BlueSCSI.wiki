@@ -1,4 +1,6 @@
-<page in progress, more details and pictures will be added later but this text is the gist of it>
+### Where to find firmware updates
+F4 BlueSCSI is *not* compatible with firmware binaries from the upstream BlueSCSI project.
+Firmware binaries for F4 BlueSCSI [can be found here](https://github.com/androda/F4_BlueSCSI/releases).
 
 There are two options for flashing firmware binaries.
 
