@@ -35,3 +35,4 @@ There are two options for flashing firmware binaries.
 * Use the "Open File" tab in the top left-ish to select your firmware binary
 * Over on the right near the "USB" pane where you refreshed, there's a button that says "Read"
   * Use the dropdown to change this to "Download" and download the firmware
+* For F4Lite, make sure you move the micro-DIP switch position 3 back to the "OFF" setting before trying to boot, otherwise it won't work
