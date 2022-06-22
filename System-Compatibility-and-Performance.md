@@ -10,7 +10,10 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
   * Macintosh SE
     * Not enough RAM to run benchmark, :(
   * Macintosh IIci
-    * F4 1400/1000
+    * F4 1700/1300
+    * F4 XCVR 1700/1250
+    * F4Lite 1600/1250
+    * F4Lite XCVR 1600/1250
   * Quadra 700
     * F4 1600/1600
     * F4 XCVR 1600/1600
@@ -32,7 +35,7 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
     * F4 1900/1800
     * F4 XCVR 1800/1800
     * F4Lite 1880/1750
-    * F4Lite XCVR 1780/1760
+    * F4Lite XCVR 1750/1750
 
 ### PowerBooks
 * PowerBook 180
