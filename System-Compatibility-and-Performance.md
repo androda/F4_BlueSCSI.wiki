@@ -43,10 +43,12 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
 * PowerBook 5x0 Series
   * F4Lite 930/750
 
+**For Non-Apple Hardware, (such as: SGI, Sun, etc) the best bet for compatibility is the XCVR series.**
+
 ## SGI Hardware
 ### Desktops
 * Indy
-  * One report of F4 BlueSCSI booting IRIX on the SGI Indy
-  * One report of F4Lite BlueSCSI booting and working on SGI Indy
-  * IRIX 6.5.22, MIPS R4600 Processor at 133MHz, F4 BlueSCSI is the only device on the bus
-  * Max read and write speed near 2MB per second for F4 BlueSCSI, [full benchmark results here](https://github.com/androda/F4_BlueSCSI/blob/main/docs/Bench_Results/SGI/Indy_R6400_133.txt)
+  * F4 XCVR [Benchmark Here](https://web.archive.org/web/20220622114721/https://forums.sgi.sh/index.php?threads/bluescsi-f4-xvcr-diskperf-stats.783/)
+  * F4  [Benchmark Here](https://github.com/androda/F4_BlueSCSI/blob/main/docs/Bench_Results/SGI/Indy_R6400_133.txt)
+    * IRIX 6.5.22, MIPS R4600 Processor at 133MHz, F4 BlueSCSI is the only device on the bus
+  * F4Lite (benchmark not reported)
