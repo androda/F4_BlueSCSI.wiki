@@ -52,3 +52,10 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
   * F4  [Benchmark Here](https://github.com/androda/F4_BlueSCSI/blob/main/docs/Bench_Results/SGI/Indy_R6400_133.txt)
     * IRIX 6.5.22, MIPS R4600 Processor at 133MHz, F4 BlueSCSI is the only device on the bus
   * F4Lite (benchmark not reported)
+
+## Atari Hardware
+### Desktops
+* Atari STE TOS 2.06 via ICD AdSCSI
+  * F4 XCVR 1024/900
+* Atari Mega STE via Internal SCSI Connector
+  * F$ XCVR 1024/900
