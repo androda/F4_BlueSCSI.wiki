@@ -58,4 +58,4 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
 * Atari STE TOS 2.06 via ICD AdSCSI
   * F4 XCVR 1024/900
 * Atari Mega STE via Internal SCSI Connector
-  * F$ XCVR 1024/900
+  * F4 XCVR 1024/900
