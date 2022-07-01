@@ -26,6 +26,9 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
 * PowerMacs
   * PowerMac 6100
     * F4 2000/1500 (6100 with G3 upgrade)
+  * Performa 6400 (180)
+    * F4 1940/1860
+    * F4Lite 1880/1800
   * PowerMac 9600
     * F4 1500/1250
     * F4 XCVR 2048/1800 (9600 with G3 upgrade)
