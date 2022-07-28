@@ -20,7 +20,8 @@ There are two options for flashing firmware binaries.
 * Browse to the binary file path and Start Programming
 * If all goes well, you will get not one but three popup messages saying that programming and verification are complete
 
-### Flash via USB
+### Flash via USB (STM32CubeProgrammer)
+* You need a USB-C cable to use this method
 * Steps for this are very similar to flashing via STLink but you don't have to buy an STLink programmer stick
 * Download and install STM32CubeProgrammer
 * Generally speaking, removing the termination resistor packs or moving termination jumpers to 'off' will allow programming via USB to work
@@ -35,4 +36,20 @@ There are two options for flashing firmware binaries.
 * Use the "Open File" tab in the top left-ish to select your firmware binary
 * Over on the right near the "USB" pane where you refreshed, there's a button that says "Read"
   * Use the dropdown to change this to "Download" and download the firmware
+* For F4Lite, make sure you move the micro-DIP switch position 3 back to the "OFF" setting before trying to boot, otherwise it won't work
+
+### Flash Via USB (qmk_toolbox)
+* You need a USB-C cable to use this method
+* Download and install the latest release of qmk_toolbox from here: https://github.com/qmk/qmk_toolbox/releases
+* Start qmk_toolbox
+* Plug in the computer-end of a USB-C cable to your computer
+* For F4:
+    * Hold down the 'boot1' button and then plug in the USB-C end to the microcontroller module
+* For F4Lite:
+    * Pull the thin plastic protective cover off the micro DIP switch and move position 3 to the "ON" setting, then plug in the USB-C end of the cable to the microcontroller module
+* If your microcontroller module is detected, you will see [something like this](https://github.com/androda/F4_BlueSCSI/blob/main/docs/Images/qmk_toolbox_STM32_Detected.PNG)
+    * Note the yellow text at the bottom
+* Click the "Open" button near the top right and select your firmware update binary file
+* Click "Flash"
+    * If all goes well, you will see some scrolling text [that ends up like this](https://github.com/androda/F4_BlueSCSI/blob/main/docs/Images/qmk_toolbox_flash_successful.PNG)
 * For F4Lite, make sure you move the micro-DIP switch position 3 back to the "OFF" setting before trying to boot, otherwise it won't work
