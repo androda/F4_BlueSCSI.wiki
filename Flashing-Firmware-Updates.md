@@ -25,7 +25,7 @@ There are two options for flashing firmware binaries.
 * Steps for this are very similar to flashing via STLink but you don't have to buy an STLink programmer stick
 * Download and install STM32CubeProgrammer
 * Generally speaking, removing the termination resistor packs or moving termination jumpers to 'off' will allow programming via USB to work
-* Plug in the USB-A side of your cable to your computer
+* Plug in the computer-end of your USB-C cable
 * For F4:
     * Hold down the 'boot1' button and then plug in the USB-C end to the microcontroller module
 * For F4Lite:
@@ -43,6 +43,7 @@ There are two options for flashing firmware binaries.
 * Download and install the latest release of qmk_toolbox from here: https://github.com/qmk/qmk_toolbox/releases
 * Start qmk_toolbox
 * Plug in the computer-end of a USB-C cable to your computer
+* Generally speaking, removing the termination resistor packs or moving termination jumpers to 'off' will allow programming via USB to work
 * For F4:
     * Hold down the 'boot1' button and then plug in the USB-C end to the microcontroller module
 * For F4Lite:
