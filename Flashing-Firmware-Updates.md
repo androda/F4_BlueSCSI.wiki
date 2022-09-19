@@ -27,7 +27,7 @@ There are two options for flashing firmware binaries.
 * Generally speaking, removing the termination resistor packs or moving termination jumpers to 'off' will allow programming via USB to work
 * Plug in the computer-end of your USB-C cable
 * For F4:
-    * Hold down the 'boot1' button and then plug in the USB-C end to the microcontroller module
+    * Hold down the 'boot0' button and then plug in the USB-C end to the microcontroller module
 * For F4Lite:
     * Pull the thin plastic protective cover off the micro DIP switch and move position 3 to the "ON" setting, then plug in the USB-C end of the cable to the microcontroller module
 * Open STM32CubeProgrammer
@@ -45,7 +45,7 @@ There are two options for flashing firmware binaries.
 * Plug in the computer-end of a USB-C cable to your computer
 * Generally speaking, removing the termination resistor packs or moving termination jumpers to 'off' will allow programming via USB to work
 * For F4:
-    * Hold down the 'boot1' button and then plug in the USB-C end to the microcontroller module
+    * Hold down the 'boot0' button and then plug in the USB-C end to the microcontroller module
 * For F4Lite:
     * Pull the thin plastic protective cover off the micro DIP switch and move position 3 to the "ON" setting, then plug in the USB-C end of the cable to the microcontroller module
 * If your microcontroller module is detected, you will see [something like this](https://github.com/androda/F4_BlueSCSI/blob/main/docs/Images/qmk_toolbox_STM32_Detected.PNG)
