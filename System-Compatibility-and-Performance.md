@@ -45,8 +45,9 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
 ### PowerBooks
 * PowerBook 180
   * F4Lite 1260/850
-* PowerBook 140
+* PowerBook 140/170
   * F4Lite 1200/800
+  * This PowerBook's badge says 140, but SCSI Director reports it's a 170.
 * PowerBook 5x0 Series
   * F4Lite 930/750
 
