@@ -45,6 +45,8 @@ F4Lite X/Y, F4 X/Y where X is read speed in kilobytes per second and Y is write 
 ### PowerBooks
 * PowerBook 180
   * F4Lite 1260/850
+* PowerBook 140
+  * F4Lite 1200/800
 * PowerBook 5x0 Series
   * F4Lite 930/750
 
